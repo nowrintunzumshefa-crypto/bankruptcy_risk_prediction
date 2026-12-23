@@ -1,7 +1,7 @@
 # 🏦 Corporate Bankruptcy Risk Prediction
 
 **Course:** MIS444 — Predictive Analytics in Business  
-**Author:** Nowrin · [WRITE YOUR ID]  
+**Author:** Nowrin_Tunzum_shefa , ID-23204175  
 **Problem type:** Binary classification (bankrupt = 1, non-bankrupt = 0)
 
 ## 📌 Project Overview
@@ -43,10 +43,7 @@ Only a small share of companies go bankrupt, but each failure can cause serious 
 
 **Important predictors:** Persistent EPS in the Last Four Seasons, Borrowing dependency, Retained Earnings to Total Assets, Debt ratio %, Continuous interest rate (after tax)
 
-## 💼 Business Recommendations
-- [WRITE: who should use the model]
-- [WRITE: what they should do when a company is flagged]
-- [WRITE: which error matters more to them and why]
+
 
 ## ⚠️ Limitations
 - The data covers Taiwanese companies from 1999 to 2009, so results may not apply to other countries or periods.
